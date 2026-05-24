@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCM — Conceptos Visuales</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: #F6F8F7; color: #151E27; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px; }
+    .badge { background: #F59E0B; color: #000; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 14px; border-radius: 4px; margin-bottom: 32px; }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; text-align: center; }
+    .sub { font-size: 15px; color: #5C6878; margin-bottom: 48px; text-align: center; max-width: 520px; line-height: 1.6; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; width: 100%; }
+    .card { background: white; border-radius: 16px; overflow: hidden; border: 1.5px solid #DDE4E8; text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.1); }
+    .card-preview { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 48px; }
+    .card-preview.a { background: #1B4E63; }
+    .card-preview.b { background: #1A2535; }
+    .card-body { padding: 24px; }
+    .card-body h2 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .card-body p { font-size: 13px; color: #5C6878; line-height: 1.6; margin-bottom: 16px; }
+    .card-link { font-size: 13px; font-weight: 700; color: #1B4E63; }
+    .note { margin-top: 40px; font-size: 12px; color: #9CA3AF; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="badge">⚠ Conceptos visuales — No distribuir</div>
+  <h1>Propuestas de Concepto Visual CCM</h1>
+  <p class="sub">Dos direcciones de identidad visual para el nuevo sitio del Consejo de Competencias Mineras. Estos son conceptos de color y layout, no diseño final.</p>
+  <div class="cards">
+    <a href="propuesta-1a.html" class="card">
+      <div class="card-preview a">
+        <svg width="48" height="52" viewBox="0 0 42 46" fill="none"><polygon points="21,1 39,45 21,31 3,45" fill="#ffffff" opacity="0.9"/><polygon points="21,31 39,45 30,45" fill="#E8A500"/></svg>
+      </div>
+      <div class="card-body">
+        <h2>Propuesta 1a — Institucional</h2>
+        <p>Teal profundo · Paleta sobria · Tipografía sólida · Tono de autoridad técnica</p>
+        <span class="card-link">Ver concepto →</span>
+      </div>
+    </a>
+    <a href="propuesta-1b.html" class="card">
+      <div class="card-preview b">
+        <svg width="48" height="52" viewBox="0 0 42 46" fill="none"><polygon points="21,1 39,45 21,31 3,45" fill="#1EA99A"/><polygon points="21,31 39,45 30,45" fill="#F07828"/></svg>
+      </div>
+      <div class="card-body">
+        <h2>Propuesta 1b — Dinámica</h2>
+        <p>Navy + Teal vibrante + Naranja · Mayor contraste · Tono moderno y energético</p>
+        <span class="card-link">Ver concepto →</span>
+      </div>
+    </a>
+  </div>
+  <p class="note">Conceptos preparados por Bastián Zambrano · Mayo 2026 · Solo para uso interno CCM</p>
+</body>
+</html>
